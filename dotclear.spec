@@ -1,6 +1,6 @@
 Name:		dotclear
 Version:	2.24
-Release:	1
+Release:	2
 Summary:	Web-based blog
 
 License:	GPLv2
